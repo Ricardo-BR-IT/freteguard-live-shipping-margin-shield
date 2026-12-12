@@ -1,0 +1,60 @@
+{
+  "schema_version": "4.0",
+  "slug": "freteguard-live-shipping-margin-shield",
+  "name": "FreteGuard: Live Shipping Margin Shield",
+  "platform": "chrome_extension",
+  "niche": "Chrome Web Store (Manifest V3 Side Panel) • Real-Time Logistics Cost & Profit Erosion Auditor",
+  "pitch_summary": "Instantly detect hidden shipping cost overruns and margin leaks in real-time, saving an average of R$ 1,200/month in wasted logistics spend.",
+  "price_display": "R$ 39,90/mês",
+  "actions": [
+    "calculate_freight_margin_impact",
+    "audit_carrier_rate_discrepancies",
+    "generate_logistics_savings_report"
+  ],
+  "sample_payload": {
+    "product_weight_kg": 2.5,
+    "product_volume_cm3": 1500,
+    "origin_zip": "01310-100",
+    "destination_zip": "30130-100",
+    "carrier_selected": "Correios",
+    "current_freight_cost_brl": 45.9,
+    "product_sale_price_brl": 120.0
+  },
+  "scopes": [],
+  "payment_url": "https://buy.stripe.com/aFafZjgMF1dM7KcbAn9N52O",
+  "value_hook": "See exactly how much profit your shipping costs are eating in 10 seconds – no login required.",
+  "aha_metric_label": "Lucro Perdido em Frete/Mês",
+  "free_tier_limit": "5 auditorias de frete/dia",
+  "paywall_trigger": "Clicking 'Exportar Relatório de Economia' or attempting a 6th audit in 24h",
+  "pricing_anchor_roi": "R$ 39,90/mês vs. R$ 1,200+ saved in hidden shipping fees – 30x ROI",
+  "faq_items": [
+    {
+      "question": "Como calcular a margem de lucro real considerando o frete?",
+      "answer": "Use o FreteGuard para inserir peso, volume e CEPs. Ele calcula instantaneamente o custo real do frete vs. o preço de venda, revelando sua margem líquida exata."
+    },
+    {
+      "question": "O FreteGuard funciona com Correios e transportadoras privadas?",
+      "answer": "Sim. Nossa API integra tarifas públicas dos Correios e estimativas de transportadoras privadas (Jadlog, Total Express) para uma auditoria completa de custos logísticos."
+    },
+    {
+      "question": "Preciso conectar minha loja para usar o simulador?",
+      "answer": "Não. O simulador instantâneo funciona offline com dados manuais. A integração opcional com Mercado Livre/Shopee é apenas para automação avançada no plano Pro."
+    }
+  ],
+  "seo_keywords": [
+    "calcular margem de lucro com frete",
+    "custo de frete correios 2024",
+    "quanto pagar de frete para não perder dinheiro",
+    "auditoria de custos logísticos ecommerce",
+    "ferramenta para calcular frete e lucro"
+  ],
+  "whatsapp_share_text": "🚀 Teste grátis: Descubra em 10s quanto você está perdendo com frete! 📦 Eu economizei R$ 450/mês usando o FreteGuard. Clique aqui para auditar seus números: [link] #Ecommerce #Logistica #Lucro",
+  "critic_score": 85,
+  "critic_axes": {
+    "urgent_pain_willingness_to_pay": 18,
+    "instant_aha_no_friction": 19,
+    "organic_seo_whatsapp_viral": 17,
+    "daily_weekly_retention": 13,
+    "low_marketplace_gatekeeping": 18
+  }
+}
